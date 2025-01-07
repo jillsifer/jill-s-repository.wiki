@@ -1,3 +1,11 @@
+
+# Table of Contents
+1. [First heading] (First-heading)
+2. [Second heading] (Second-heading)
+
+
+
+
 Welcome to the jill-s-repository wiki!
 # First heading
 ## Second heading
