@@ -49,4 +49,6 @@ _In this section provide a brief summary of the reference information plan to pr
 ### <Freestyle Heading>
 _Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
 
+![](https://github.com/jillsifer/jill-s-repository/blob/main/Looking%20back%20to%20California%20from%20first%20rest%20stop%20over%20Arizona%20state%20line%2012.23.2024.jpg)
+
 [jillsifer@gmail.com](mailto:jillsifer@gmail.com)
